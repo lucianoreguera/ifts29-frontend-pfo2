@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>METALLUM ACADEMY — PFO2 Portal de Acceso</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-principal: #0b0b0b;
+        --bg-tarjeta: #161616;
+        --acento-rojo: #c8102e;
+        --acento-oro: #f1c40f;
+        --texto-blanco: #ffffff;
+        --texto-gris: #aaaaaa;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: var(--bg-principal);
+        color: var(--texto-blanco);
+        font-family: "Inter", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        overflow-x: hidden;
+      }
+
+      /* Fondo decorativo sutil */
+      body::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(
+          circle at 50% 30%,
+          rgba(200, 16, 46, 0.08) 0%,
+          transparent 70%
+        );
+        z-index: -1;
+      }
+
+      header {
+        text-align: center;
+        padding: 2.5rem 1rem 1.5rem;
+        border-bottom: 2px solid rgba(200, 16, 46, 0.2);
+        background: rgba(22, 22, 22, 0.5);
+        backdrop-filter: blur(8px);
+      }
+
+      header h1 {
+        font-family: "Bebas Neue", sans-serif;
+        font-size: 3.5rem;
+        letter-spacing: 2px;
+        color: var(--texto-blanco);
+        text-shadow: 0 0 10px rgba(200, 16, 46, 0.6);
+        margin-bottom: 0.5rem;
+      }
+
+      header h1 span {
+        color: var(--acento-rojo);
+      }
+
+      .subtitle {
+        font-size: 1.1rem;
+        color: var(--acento-oro);
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        font-weight: 600;
+      }
+
+      main {
+        max-width: 1000px;
+        margin: 3rem auto;
+        padding: 0 1.5rem;
+        width: 100%;
+      }
+
+      /* Sección de Información General */
+      .info-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        margin-bottom: 3rem;
+      }
+
+      @media (max-width: 768px) {
+        .info-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .card-info {
+        background-color: var(--bg-tarjeta);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        border-left: 4px solid var(--acento-oro);
+        padding: 1.8rem;
+        border-radius: 4px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      }
+
+      .card-info.materia {
+        border-left-color: var(--acento-rojo);
+      }
+
+      .card-info h2 {
+        font-family: "Bebas Neue", sans-serif;
+        font-size: 1.8rem;
+        letter-spacing: 1px;
+        margin-bottom: 1rem;
+        color: var(--texto-blanco);
+      }
+
+      .card-info p {
+        color: var(--texto-gris);
+        line-height: 1.6;
+        margin-bottom: 0.8rem;
+        font-size: 0.95rem;
+      }
+
+      .card-info p strong {
+        color: var(--texto-blanco);
+      }
+
+      /* Sección de Accesos (Links) */
+      .links-section h2 {
+        font-family: "Bebas Neue", sans-serif;
+        font-size: 2.2rem;
+        letter-spacing: 1px;
+        margin-bottom: 1.5rem;
+        text-align: center;
+        color: var(--texto-blanco);
+      }
+
+      .links-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+      }
+
+      @media (max-width: 768px) {
+        .links-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .btn-access {
+        background-color: var(--bg-tarjeta);
+        border: 1px solid rgba(200, 16, 46, 0.3);
+        border-radius: 4px;
+        padding: 2rem 1.5rem;
+        text-align: center;
+        text-decoration: none;
+        color: var(--texto-blanco);
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .btn-access::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.05),
+          transparent
+        );
+        transition: 0.5s;
+      }
+
+      .btn-access:hover::before {
+        left: 100%;
+      }
+
+      .btn-access .icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        transition: transform 0.3s ease;
+      }
+
+      .btn-access h3 {
+        font-family: "Bebas Neue", sans-serif;
+        font-size: 1.5rem;
+        letter-spacing: 1px;
+        margin-bottom: 0.5rem;
+      }
+
+      .btn-access p {
+        font-size: 0.85rem;
+        color: var(--texto-gris);
+      }
+
+      /* Hover states mas agresivos/rockeros */
+      .btn-access:hover {
+        transform: translateY(-5px);
+        border-color: var(--acento-rojo);
+        box-shadow: 0 0 15px rgba(200, 16, 46, 0.4);
+      }
+
+      .btn-access.prompt-btn:hover {
+        border-color: var(--acento-oro);
+        box-shadow: 0 0 15px rgba(241, 196, 15, 0.3);
+      }
+
+      .btn-access:hover .icon {
+        transform: scale(1.15) rotate(5deg);
+      }
+
+      footer {
+        text-align: center;
+        padding: 2rem 1rem;
+        background-color: #050505;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        font-size: 0.85rem;
+        color: var(--texto-gris);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>⚡ METALLUM <span>PORTAL</span></h1>
+      <div class="subtitle">Práctica Formativa Obligatoria 2</div>
+    </header>
+
+    <main>
+      <section class="info-grid">
+        <div class="card-info">
+          <h2>🤘 Datos del Alumno</h2>
+          <p><strong>Estudiante:</strong> Luciano Oscar Reguera</p>
+          <p>
+            <strong>Especialidad:</strong> Systems Engineer & Front-End
+            Developer
+          </p>
+          <p>
+            <strong>Entorno de Pruebas:</strong> Entorno Autónomo Riguroso sin
+            manipulación de código de terceros.
+          </p>
+        </div>
+
+        <div class="card-info materia">
+          <h2>📚 Información Académica</h2>
+          <p><strong>Institución:</strong> IFTS N.°29</p>
+          <p>
+            <strong>Materia:</strong> Desarrollo de Sistemas Web (Front End)
+          </p>
+          <p>
+            <strong>Objetivo del Trabajo:</strong> Evaluar la capacidad de
+            resolución y desarrollo autónomo de dos agentes de IA distintos
+            utilizando exactamente la misma instrucción inicial de alta
+            precisión.
+          </p>
+        </div>
+      </section>
+
+      <section class="links-section">
+        <h2>🔥 Entradas del Backstage</h2>
+        <div class="links-grid">
+          <a href="./prompt.txt" class="btn-access prompt-btn" target="_blank">
+            <div class="icon">📝</div>
+            <h3>Especificación Técnica</h3>
+            <p>Ver Prompt Inicial Utilizado</p>
+          </a>
+
+          <a href="./agente-antigravity/index.html" class="btn-access">
+            <div class="icon">🚀</div>
+            <h3>Agente Antigravity</h3>
+            <p>Modelo: Gemini 3.5 Flash / Custom Agent</p>
+          </a>
+
+          <a href="./agente-claude/index.html" class="btn-access">
+            <div class="icon">🦾</div>
+            <h3>Claude Code</h3>
+            <p>Modelo: Claude 4.6 Sonnet (CLI Agent)</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Metallum Academy &copy; 2026 — Diseñado bajo estándares de ingeniería y
+        testing de arquitectura limpia.
+      </p>
+    </footer>
+  </body>
+</html>

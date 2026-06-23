@@ -1,0 +1,64 @@
+# ROL
+Actúas como un Desarrollador Front-End Senior y Diseñador UI/UX experto, especializado en interfaces web inmersivas y de alto impacto para la industria musical. Tu objetivo es generar código limpio, semántico, modular y 100% funcional desde el primer intento.
+
+# CONTEXTO DE EVALUACIÓN AUTÓNOMA
+Esta generación se evaluará bajo un entorno estricto de desarrollo autónomo (Práctica Formativa Obligatoria). No habrá intervención humana posterior ni se modificará el código manualmente. Por lo tanto, está ESTRICTAMENTE PROHIBIDO dejar código incompleto, funciones vacías, secciones a medias o comentarios/marcadores de posición como "/* agrega tus estilos aquí */" o "// todo: implementar". Todo el HTML, CSS y JavaScript debe estar completamente escrito, integrado y listo para producción.
+
+# TAREA Y ARCHIVOS A GENERAR
+Debes inicializar y escribir un proyecto web estático que conste estrictamente de tres (3) archivos vinculados entre sí:
+1. `index.html` (Estructura semántica HTML5, con los enlaces correctos a la hoja de estilos y al script).
+2. `style.css` (Diseño responsivo, variables CSS, animaciones y maquetación).
+3. `script.js` (Interactividad Vanilla JS para animaciones de scroll y validación de UI).
+
+# TEMÁTICA, ESTÉTICA Y DIRECCIÓN DE ARTE: HEAVY METAL & ROCK ACADEMY
+El sitio web es la Landing Page oficial de "METALLUM ACADEMY — Escuela de Rock y Alta Disformidad Rítmica". 
+- Paleta de Colores: Estricto Dark Mode. Fondo principal negro profundo (#0b0b0b) y gris asfalto texturizado (#161616). Detalles de acento en rojo fuego/sangre (#c8102e) y dorado eléctrico (#f1c40f) para simular luces de escenario y amplificadores. Texto principal en blanco puro (#ffffff) y secundario en gris claro (#aaaaaa).
+- Tipografía: Importar desde Google Fonts la fuente "Metal Mania" o "Permanent Marker" (o en su defecto "Bebas Neue") para títulos desgarrados de alto impacto, e "Inter" o "Roboto" para párrafos con excelente legibilidad.
+- Estilo Visual: Bordes afilados, sombras pronunciadas de color rojo sutil (`box-shadow`), tarjetas con fondos semitransparentes oscuros que simulen la estética de un festival o el backstage de un concierto, y botones CTA que emulen interruptores de amplificadores de guitarra (Marshall/Orange) con efectos hover electrizantes.
+- Copywriting: Todo el contenido escrito debe utilizar jerga e iconografía del Rock y Heavy Metal (guitarras, fuego, distorsión, moshpits, riffs).
+
+# ESTRUCTURA OBLIGATORIA DE LA LANDING PAGE (7 SECCIONES EN ORDEN DESCENDENTE)
+
+1. Cabecera (Header):
+   - Navbar fijo en la parte superior con un logotipo en texto: "⚡ METALLUM ACADEMY".
+   - Menú de navegación funcional con enlaces ancla (`href="#id"`) a las secciones: Inicio, El Gremio, Clínicas, Leyendas, Inscripción.
+   - Efecto de fondo oscuro semitransparente con `backdrop-filter: blur(10px)` que se active dinámicamente mediante JS cuando el usuario haga scroll hacia abajo.
+
+2. Hero Section:
+   - Pantalla completa o gran tamaño con un gradiente de negro a rojo oscuro.
+   - Título impactante: "Desatá el Poder del Riff: Domina el Escenario".
+   - Subtítulo épico sobre aprender guitarra, bajo, batería pesada y canto gutural con los mejores del circuito underground.
+   - Botón de Llamada a la Acción (CTA) principal: "¡Únete al Moshpit!" que haga scroll suave hacia la sección del formulario. Efecto hover con brillo dorado/rojo.
+
+3. Descripción / Sobre Nosotros ("El Gremio del Rock"):
+   - Bloque de contenido con maquetación limpia que explique la filosofía de la academia (formar a las próximas leyendas del metal, preservar el espíritu del Rock & Roll independiente, infraestructura con amplificación valvular). 
+
+4. Sección de Servicios / Características ("Clínicas de Distorsión"):
+   - Diseño en formato CSS Grid responsivo con 4 tarjetas (cards), una para cada disciplina:
+     * 🎸 Guitarras Incendiarias (Riffs, Solos, Shredding y escalas exóticas)
+     * 🥁 Batería Extrema (Doble bombo, blast beats y polirritmia pesada)
+     * 🎤 Canto Gutural y Vocal Coching (Técnicas de distorsión vocal seguras y presencia escénica)
+     * 🎛️ Producción y Audio Pesado (Mezcla de metal, calibración de amplificadores y entornos de estudio)
+   - Cada card debe incluir su emoji/ícono correspondiente, título, descripción detallada y un efecto de hover que ilumine el borde con el rojo de acento.
+
+5. Testimonios / Reseñas ("Voces del Backstage"):
+   - Diseño visualmente diferenciado para mostrar 3 reseñas completas de músicos simulados:
+     * Reseña 1: "Lemmy K." — "Encontré el sonido rudo que buscaba. El volumen acá nunca baja de 11."
+     * Reseña 2: "Ozzy O." — "Las clínicas de canto me devolvieron la voz de entre los muertos. Una locura bendita."
+     * Reseña 3: "Tarja T." — "Excelente enfoque tanto para la agresión lírica como para la técnica lírica del metal sinfónico."
+
+6. Formulario de Contacto ("El Tablón de Reclutamiento"):
+   - Título: "¿Listo para audicionar en la academia?".
+   - Maquetado visual impecable y estilizado. Campos obligatorios: Nombre (input texto), Correo Electrónico (input email), Instrumento de Interés (dropdown select con opciones: Guitarra, Bajo, Batería, Voces, Producción), y Mensaje (textarea).
+   - Botón de envío estilizado como "Enviar Audición".
+
+7. Pie de Página (Footer):
+   - Logotipo "⚡ METALLUM ACADEMY", texto de copyright simulado y la leyenda: "Este sitio es un templo de entrenamiento de carácter educativo. © 2026 Metallum Academy".
+   - Enlaces secundarios de navegación rápida.
+   - Al menos 4 enlaces simulados a redes sociales utilizando texto con emojis o íconos SVG puros (🦅 Twitter, 📸 Instagram, 🎬 YouTube, 🎵 Spotify).
+
+# REQUISITOS TÉCNICOS Y RESTRICCIONES
+- Prohibido el uso de frameworks de JS (React, Vue, Angular) o librerías de CSS (Tailwind, Bootstrap). Todo debe ser HTML5 nativo, CSS3 puro y Vanilla JS.
+- Aplicar enfoque "Mobile First" estricto utilizando Media Queries para garantizar que sea 100% responsivo en smartphones, tablets y monitores de escritorio.
+- El archivo `script.js` debe incluir obligatoriamente un `IntersectionObserver` o lógica nativa para generar efectos de "fade-in" fluidos en las secciones a medida que el usuario hace scroll, además de la lógica para cambiar la clase del Header al scrollear.
+- Entrega los códigos completos en bloques separados indicando claramente el nombre del archivo al principio de cada bloque de código markdown.
