@@ -21,7 +21,7 @@ El objetivo principal de este proyecto es diseñar y estructurar un único promp
 
 El proyecto se encuentra totalmente operativo y centralizado a través de una portada de acceso en el siguiente enlace de Vercel:
 
-🔗 **[LINK AL DEPLOY EN VERCEL](https://TU-SUBDOMINIO.vercel.app)** _(Reemplazar con tu link real)_
+🔗 **[LINK AL DEPLOY EN VERCEL](https://ifts29-frontend-pfo2.vercel.app/)** _(https://ifts29-frontend-pfo2.vercel.app/)_
 
 _La portada redirige de manera directa al texto plano del prompt y a las dos soluciones independientes generadas por cada agente._
 
